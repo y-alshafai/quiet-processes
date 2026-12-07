@@ -71,8 +71,7 @@ bool run_detail_mode(const wchar_t* arguments, int& status) {
             report = startup_report();
         } else if (started) {
             const auto snapshot = take_snapshot();
-            const auto target = std::find_if(snapshot.processes.begin(), snapshot.processes.end(),
-                                             [pid](const auto& entry) { return entry.pid == pid; });
+            const auto target = std::ranges::find(snapshot.processes, pid, &Process::pid);
             if (target != snapshot.processes.end()) {
                 const auto time = as_filetime(started);
                 const auto path = read_image_path(*target, time);

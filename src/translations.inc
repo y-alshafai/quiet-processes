@@ -23,7 +23,7 @@
     {L"%.1f MiB", L"%.1f Mio", L"%.1f MiB"},
     {L"%.2f seconds", L"%.2f secondes", L"%.2f ثانية"},
     {L") immediately? Unsaved work in this process can be lost.", L") immédiatement ? Le travail non enregistré dans ce processus risque d’être perdu.", L") فوراً؟ قد تفقد العمل غير المحفوظ في هذه العملية."},
-    {L"A Windows process monitor from the designer of Quiet Switch.", L"Un moniteur de processus Windows conçu par le créateur de Quiet Switch.", L"أداة لمراقبة عمليات ويندوز من مصمم Quiet Switch."},
+    {L"A portable process monitor for Windows 11.", L"Un moniteur de processus portable pour Windows 11.", L"أداة محمولة لمراقبة العمليات في Windows 11."},
     {L"ALL USERS  \u00B7  32-BIT RUN", L"TOUS LES UTILISATEURS · RUN 32 BITS", L"كل المستخدمين · RUN ‏32 بت"},
     {L"ALL USERS  \u00B7  32-BIT RUN ONCE", L"TOUS LES UTILISATEURS · RUN ONCE 32 BITS", L"كل المستخدمين · RUN ONCE ‏32 بت"},
     {L"ALL USERS  \u00B7  RUN", L"TOUS LES UTILISATEURS · RUN", L"كل المستخدمين · RUN"},

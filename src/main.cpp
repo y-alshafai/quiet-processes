@@ -951,8 +951,9 @@ void App::show_help() const {
 void App::show_about() const {
     DetailJob about;
     about.name = qp::tr(L"About Quiet Processes");
-    about.report = std::wstring(qp::tr(L"Trial 0.5")) + L"\r\n" + qp::tr(L"Built by Yamen Alshafai") +
-        L"\r\n\r\n" + qp::tr(L"A Windows process monitor from the designer of Quiet Switch.") + L"\r\n\r\n" + feedback_url;
+    about.report = std::wstring(qp::tr(L"Trial 0.5")) + L"\r\n\r\n" +
+        qp::tr(L"A portable process monitor for Windows 11.") + L"\r\n\r\n" +
+        feedback_url + L"\r\n\r\n" + qp::tr(L"Built by Yamen Alshafai");
     show_report(about, ReportView::About);
 }
 

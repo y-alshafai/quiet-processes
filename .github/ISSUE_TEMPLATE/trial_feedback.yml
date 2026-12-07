@@ -1,5 +1,5 @@
 name: Trial feedback or feature request
-description: Share a test result, request a change, or tell us how the trial worked on your PC.
+description: Share a test result or suggest a change.
 title: "[Feedback] "
 body:
   - type: input
@@ -11,6 +11,6 @@ body:
     id: feedback
     attributes:
       label: Feedback
-      description: Describe what you tried, the result, and any change that would help. Remove sensitive paths or commands from attachments.
+      description: Describe what you tried, what happened, and what would help. Remove personal paths, account names, and command lines from any report or attachment.
     validations:
       required: true

@@ -1,4 +1,5 @@
 /release/
+/release-amd64-container/
 *.obj
 *.o
 *.exe

@@ -21,12 +21,12 @@ body:
   - type: input
     id: windows
     attributes:
-      label: Windows build, processor, and access level
-      description: Include standard or administrator access. The winver command shows your Windows build.
+      label: Windows build and app access level
+      description: Run winver to find your Windows build. Say whether Quiet Processes was running with standard or administrator access.
   - type: textarea
     id: repro
     attributes:
       label: What happened and how can we reproduce it?
-      description: Include what you expected and the interface language. Remove sensitive paths and command-line arguments from attachments.
+      description: Include what you expected and what happened. Remove personal paths, account names, and command lines from any report or attachment.
     validations:
       required: true
