@@ -1,4 +1,4 @@
-Quiet Processes Trial 0.5 for Windows 11
+Quiet Processes Trial 0.5.1 for Windows 11
 
 GET STARTED
 

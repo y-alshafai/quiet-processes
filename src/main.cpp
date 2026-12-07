@@ -174,7 +174,7 @@ INT_PTR CALLBACK detail_dialog_proc(HWND window, UINT message, WPARAM wparam, LP
                  {px(16), px(9), area.right - px(16), px(41)},
                  data->heading, data->palette.text);
             if (data->view == ReportView::Help)
-                text(dc, std::wstring(L"Quiet Processes · ") + qp::tr(L"Trial 0.5"),
+                text(dc, std::wstring(L"Quiet Processes · ") + qp::tr(L"Trial 0.5.1"),
                      {px(16), area.bottom - px(38), area.right - px(105), area.bottom - px(11)}, data->font, data->palette.muted);
         }
         EndPaint(window, &frame);
@@ -951,7 +951,7 @@ void App::show_help() const {
 void App::show_about() const {
     DetailJob about;
     about.name = qp::tr(L"About Quiet Processes");
-    about.report = std::wstring(qp::tr(L"Trial 0.5")) + L"\r\n\r\n" +
+    about.report = std::wstring(qp::tr(L"Trial 0.5.1")) + L"\r\n\r\n" +
         qp::tr(L"A portable process monitor for Windows 11.") + L"\r\n\r\n" +
         feedback_url + L"\r\n\r\n" + qp::tr(L"Built by Yamen Alshafai");
     show_report(about, ReportView::About);

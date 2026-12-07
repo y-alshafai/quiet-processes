@@ -4,14 +4,14 @@ Quiet Processes is a portable Windows 11 process monitor. See what is running, f
 
 ## Download
 
-Trial 0.5 is a prerelease. Find your architecture under **Settings > System > About > System type**, then choose a ZIP.
+Trial 0.5.1 is a prerelease. Find your architecture under **Settings > System > About > System type**, then choose a ZIP.
 
 | Windows 11 architecture | Portable ZIP |
 | --- | --- |
-| ARM64 for Windows on Arm | [Download ARM64](https://github.com/y-alshafai/quiet-processes/releases/download/v0.5/Quiet-Processes-Trial-0.5-Portable-ARM64.zip) |
-| x64 for 64-bit Intel and AMD PCs | [Download x64](https://github.com/y-alshafai/quiet-processes/releases/download/v0.5/Quiet-Processes-Trial-0.5-Portable-AMD64.zip) |
+| ARM64 for Windows on Arm | [Download ARM64](https://github.com/y-alshafai/quiet-processes/releases/download/v0.5.1/Quiet-Processes-Trial-0.5.1-Portable-ARM64.zip) |
+| x64 for 64-bit Intel and AMD PCs | [Download x64](https://github.com/y-alshafai/quiet-processes/releases/download/v0.5.1/Quiet-Processes-Trial-0.5.1-Portable-AMD64.zip) |
 
-Extract the ZIP and open `QuietProcesses.exe`. The executable is unsigned. See the [release notes and SHA-256 checksums](https://github.com/y-alshafai/quiet-processes/releases/tag/v0.5).
+Extract the ZIP and open `QuietProcesses.exe`. The executable is unsigned. See the [release notes and SHA-256 checksums](https://github.com/y-alshafai/quiet-processes/releases/tag/v0.5.1).
 
 ## Use Quiet Processes
 

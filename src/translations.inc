@@ -165,7 +165,7 @@
     {L"Top memory", L"Tri mémoire", L"أعلى ذاكرة"},
     {L"Total CPU time", L"Temps processeur total", L"إجمالي وقت المعالج"},
     {L"Tray process list", L"Liste des processus de la zone de notification", L"قائمة العمليات في منطقة الإعلام"},
-    {L"Trial 0.5", L"Version d’essai 0.5", L"الإصدار التجريبي 0.5"},
+    {L"Trial 0.5.1", L"Version d’essai 0.5.1", L"الإصدار التجريبي 0.5.1"},
     {L"Try copy again", L"Réessayer", L"أعد النسخ"},
     {L"Unavailable", L"Indisponible", L"غير متاح"},
     {L"Unavailable\r\n", L"Indisponible\r\n", L"غير متاح\r\n"},
