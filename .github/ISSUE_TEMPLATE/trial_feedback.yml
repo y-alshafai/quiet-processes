@@ -1,0 +1,16 @@
+name: Trial feedback or feature request
+description: Share a test result, request a change, or tell us how the trial worked on your PC.
+title: "[Feedback] "
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Windows build and processor architecture
+      placeholder: Windows 11, ARM64 or x64, native or emulated
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Describe what you tried, the result, and any change that would help. Remove sensitive paths or commands from attachments.
+    validations:
+      required: true

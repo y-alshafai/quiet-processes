@@ -1,0 +1,5 @@
+/release/
+*.obj
+*.o
+*.exe
+__pycache__/

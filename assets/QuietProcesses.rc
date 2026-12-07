@@ -1,0 +1,29 @@
+#include <windows.h>
+1 RT_MANIFEST "assets/QuietProcesses.manifest"
+101 ICON "assets/QuietProcesses.ico"
+
+1 VERSIONINFO
+FILEVERSION 0,5,0,0
+PRODUCTVERSION 0,5,0,0
+FILEFLAGSMASK 0x3fL
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "Quiet Processes"
+            VALUE "FileVersion", "0.5.0"
+            VALUE "InternalName", "QuietProcesses"
+            VALUE "OriginalFilename", "QuietProcesses.exe"
+            VALUE "ProductName", "Quiet Processes"
+            VALUE "ProductVersion", "Trial 0.5"
+            VALUE "CompanyName", "Yamen Alshafai"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

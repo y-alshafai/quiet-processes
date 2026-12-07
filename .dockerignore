@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!assets/
+!assets/**
+!src/
+!src/**
+!tests/
+!tests/**
+!build.sh

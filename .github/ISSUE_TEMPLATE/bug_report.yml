@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a crash, incorrect result, or usability problem.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Trial version
+      placeholder: "0.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: Executable architecture
+      options:
+        - ARM64
+        - AMD64 / x64
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build, processor, and access level
+      description: Include standard or administrator access. The winver command shows your Windows build.
+  - type: textarea
+    id: repro
+    attributes:
+      label: What happened and how can we reproduce it?
+      description: Include what you expected and the interface language. Remove sensitive paths and command-line arguments from attachments.
+    validations:
+      required: true
